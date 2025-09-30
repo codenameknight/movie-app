@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
-import { API_KEY } from "../config";
 import MovieCard from "./MovieCard";
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 function useQuery() {
   return new URLSearchParams(useLocation().search);

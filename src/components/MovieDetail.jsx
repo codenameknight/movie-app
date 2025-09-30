@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 
 import "../App.css";
-import { API_KEY } from "../config";
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 function MovieDetail({ favorites, setFavorites }) {
   const { id } = useParams();

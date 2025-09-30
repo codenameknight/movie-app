@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import "../App.css";
-import { API_KEY } from "../config";
+
 import MovieCard from "./MovieCard";
+
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 function Home({ favorites, setFavorites }) {
   const [movies, setMovies] = useState([]);

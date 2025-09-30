@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { API_KEY } from "../config";
+const API_KEY = import.meta.env.VITE_API_KEY;
 
 function SearchBar() {
   const [query, setQuery] = useState("");
